@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClipMind</title>
+<meta name="description" content="ClipMind: aplicación de escritorio que crea clips de directos y los sube al canal de YouTube de su usuario.">
+<style>
+  :root { --bg: #f7f7fb; --fg: #1d1d27; --muted: #5b5b6b; --card: #fff; --line: #e3e3ec; --accent: #6d4aff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111118; --fg: #ececf3; --muted: #a3a3b5; --card: #1a1a24; --line: #2c2c3a; --accent: #9d86ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 2.2rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 32px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; margin-bottom: 16px; }
+  h2 { font-size: 1.1rem; margin: 0 0 8px; }
+  ul { margin: 0; padding-left: 20px; }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: .9rem; margin-top: 32px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ClipMind</h1>
+  <p class="sub">Detector de momentos: crea clips de directos y los publica en tu canal de YouTube.</p>
+
+  <div class="card">
+    <h2>Qué es</h2>
+    <p>ClipMind es una aplicación de escritorio de uso personal. Vigila directos de Twitch, Kick o YouTube, detecta los mejores momentos, graba clips y ayuda a montar vídeos. Funciona en el ordenador de quien la usa: no es un servicio web y no tiene servidores propios.</p>
+  </div>
+
+  <div class="card">
+    <h2>Subida a YouTube</h2>
+    <ul>
+      <li>Si el usuario conecta su canal, ClipMind sube los vídeos que él elige, con el título, la descripción y la miniatura que él indica.</li>
+      <li>Usa la API de datos de YouTube con dos permisos: subir y gestionar vídeos, y ver la cuenta de YouTube (para mostrar el nombre del canal conectado).</li>
+      <li>El acceso se puede retirar en cualquier momento desde ClipMind o desde <a href="https://myaccount.google.com/permissions">tu cuenta de Google</a>.</li>
+    </ul>
+  </div>
+
+  <p><a href="privacidad.html">Política de privacidad</a></p>
+
+  <footer>ClipMind usa los Servicios de API de YouTube. <a href="https://www.youtube.com/t/terms">Términos del Servicio de YouTube</a> · <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a></footer>
+</main>
+</body>
+</html>
